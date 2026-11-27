@@ -1,0 +1,69 @@
+{
+  "schema_version": 1,
+  "version": "1.0.2",
+  "install_files": [
+    {
+      "source": "global/AGENTS.md",
+      "destination": "~/.codex/AGENTS.md",
+      "sha256": "3680ac712df5fe868ff985c3e0440ca929756be5530344922271cb4edde379e9",
+      "size": 19754
+    },
+    {
+      "source": "skills/development-orchestration/SKILL.md",
+      "destination": "~/.agents/skills/development-orchestration/SKILL.md",
+      "sha256": "ceb5bceb1e033999eb874b7285a6d4185241f9a07eebe631cd5c928a406a6957",
+      "size": 24246
+    },
+    {
+      "source": "skills/development-orchestration/references/coordination.md",
+      "destination": "~/.agents/skills/development-orchestration/references/coordination.md",
+      "sha256": "88aba83301a00ea0017e1cca9418d6f58ea73f9e10ea029038c5c280cd96d142",
+      "size": 12983
+    },
+    {
+      "source": "skills/development-orchestration/references/project-state.md",
+      "destination": "~/.agents/skills/development-orchestration/references/project-state.md",
+      "sha256": "e6410b4826fde9d2a61db9eb27cba5fde2435318bc4097447f6db7f20610cf38",
+      "size": 13387
+    },
+    {
+      "source": "skills/development-orchestration/references/release.md",
+      "destination": "~/.agents/skills/development-orchestration/references/release.md",
+      "sha256": "cd7cf908030c3c2a567d809f87806cc845d4148d4702461fae26966efb77f542",
+      "size": 10067
+    },
+    {
+      "source": "skills/development-orchestration/references/ui-approval.md",
+      "destination": "~/.agents/skills/development-orchestration/references/ui-approval.md",
+      "sha256": "a414c2e8df61da9be8ded05c39954d4f2834d8a529c569e9bd7f5877a33fa992",
+      "size": 10003
+    },
+    {
+      "source": "skills/engineering-workflow/SKILL.md",
+      "destination": "~/.agents/skills/engineering-workflow/SKILL.md",
+      "sha256": "89cc8819730da9f7cb48e141c34673fea4cc691c2eac17786d1be01980426e42",
+      "size": 13536
+    },
+    {
+      "source": "skills/mcp-github-keeper/SKILL.md",
+      "destination": "~/.codex/skills/mcp-github-keeper/SKILL.md",
+      "sha256": "118a4563d176852e978bde10ad2b48f3edccf3d5438d9c06e8ec551851f462d6",
+      "size": 6232
+    },
+    {
+      "source": "templates/AGENTS.md",
+      "destination": "~/.codex/templates/automation-project-AGENTS.md",
+      "sha256": "c947f83e1c5616442e0615d959cfafbd1c86e562117805c12cf89178e229e420",
+      "size": 4888
+    }
+  ],
+  "preserved_repository_files": [
+    "skills/app-operations/SKILL.md"
+  ],
+  "documents": {
+    "installation": "MIGRATION.md",
+    "acceptance": "ACCEPTANCE.md",
+    "cache_integrity": "docs/CACHE_INTEGRITY.md",
+    "web_chat": "web-chat/PROJECT_INSTRUCTIONS.md"
+  }
+}
